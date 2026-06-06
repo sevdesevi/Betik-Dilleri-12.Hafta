@@ -4,7 +4,7 @@ function isimGoster()
     var isim="Asya";
     alert(isim);
 }
-isimGoster(); //Burak Şahin Tarafından Kodlandı
+isimGoster(); //
 
 if( 15 > 10) {
     var sayi = 17;
